@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff7f7"><title>অ্যাডমিশন টেস্ট | MCQ পরীক্ষা</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<header class="topbar glass">
+  <a class="brand" href="#"><span class="brand-mark">✦</span><span>অ্যাডমিশন<span class="brand-red">টেস্ট</span><small>MCQ PRACTICE PLATFORM</small></span></a>
+  <nav><a href="#setup">পরীক্ষা</a><a href="#how">নির্দেশনা</a><button id="historyBtn" class="nav-btn">ফলাফল</button></nav>
+</header>
+<main class="container">
+<section class="hero">
+  <div class="hero-copy"><span class="eyebrow"><i></i> বিশ্ববিদ্যালয় ভর্তি প্রস্তুতি</span><h1>প্রস্তুতি হোক <em>নিজের গতিতে</em></h1><p>বিষয়, অধ্যায় ও বিশ্ববিদ্যালয় বেছে নিয়ে নিজের মতো MCQ পরীক্ষা দাও। প্রতিটি পরীক্ষার ফলাফল ও ভুলের বিশ্লেষণ দেখো।</p><a class="primary-btn" href="#setup">পরীক্ষা সাজাও <span>→</span></a></div>
+  <div class="hero-art glass"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="hero-icon">✎</div><div class="floating-card fc-one">✓ <span>সঠিক উত্তর</span></div><div class="floating-card fc-two">−০.২৫ <span>নেগেটিভ মার্ক</span></div><div class="hero-stat"><b>MCQ</b><small>অনুশীলন ও মূল্যায়ন</small></div></div>
+</section>
+<section id="setup" class="panel glass">
+  <div class="section-heading"><div><span class="eyebrow">EXAM CONFIGURATION</span><h2>পরীক্ষা তৈরি করো</h2><p>তোমার প্রয়োজন অনুযায়ী প্রশ্ন নির্বাচন করো।</p></div><span class="step-pill">01 / সেটআপ</span></div>
+  <div class="setup-grid">
+    <div class="field-block full"><label>পরীক্ষার ধরন</label><div class="choice-row" id="modeChoices"><button class="choice active" data-mode="mixed">সব বিষয়</button><button class="choice" data-mode="subject">বিষয়ভিত্তিক</button><button class="choice" data-mode="chapter">অধ্যায়ভিত্তিক</button></div></div>
+    <div class="field-block"><label for="subjectSelect">বিষয় নির্বাচন</label><select id="subjectSelect"><option value="">সব বিষয়</option></select></div>
+    <div class="field-block"><label for="paperSelect">পত্র</label><select id="paperSelect"><option value="">সব পত্র</option></select></div>
+    <div class="field-block full"><label>অধ্যায় নির্বাচন <small>একাধিক নির্বাচন করা যাবে</small></label><div id="chapterList" class="chip-list"><span class="muted">প্রথমে বিষয় নির্বাচন করো</span></div><div class="mini-actions"><button id="selectAllChapters">সব অধ্যায়</button><button id="clearChapters">নির্বাচন বাতিল</button></div></div>
+    <div class="field-block full"><label>বিশ্ববিদ্যালয় নির্বাচন <small>ফাঁকা রাখলে সব বিশ্ববিদ্যালয়ের প্রশ্ন আসবে</small></label><div id="universityList" class="chip-list"></div></div>
+    <div class="field-block"><label for="countSelect">প্রশ্নের সংখ্যা</label><select id="countSelect"><option value="20">২০টি প্রশ্ন</option><option value="30">৩০টি প্রশ্ন</option><option value="50" selected>৫০টি প্রশ্ন</option><option value="100">১০০টি প্রশ্ন</option><option value="all">নির্বাচিত সব প্রশ্ন</option><option value="custom">নিজে লিখব</option></select><input id="customCount" class="hidden extra-input" type="number" min="1" placeholder="প্রশ্নের সংখ্যা"></div>
+    <div class="field-block"><label for="timeSelect">সময়</label><select id="timeSelect"><option value="15">১৫ মিনিট</option><option value="30" selected>৩০ মিনিট</option><option value="45">৪৫ মিনিট</option><option value="60">৬০ মিনিট</option><option value="custom">নিজে নির্ধারণ</option><option value="0">সময় ছাড়া</option></select><input id="customTime" class="hidden extra-input" type="number" min="1" placeholder="সময় (মিনিট)"></div>
+  </div>
+  <div class="settings-row"><div><b>প্রশ্ন ও অপশনের ক্রম এলোমেলো</b><small>প্রতিবার নতুনভাবে প্রশ্ন সাজানো হবে</small></div><label class="switch"><input type="checkbox" id="shuffleToggle" checked><span></span></label></div>
+  <div class="settings-row"><div><b>নেগেটিভ মার্কিং</b><small>ভুল উত্তরের জন্য ০.২৫ নম্বর কাটা হবে</small></div><label class="switch"><input type="checkbox" id="negativeToggle" checked><span></span></label></div>
+  <div class="mark-note"><span>＋</span><div><b>সঠিক উত্তর: ১.০০ নম্বর</b><small>ভুল উত্তর: −০.২৫ নম্বর · উত্তর না দিলে: ০ নম্বর</small></div></div>
+  <button id="startBtn" class="primary-btn start-btn">পরীক্ষা শুরু করো <span>→</span></button><p id="setupMessage" class="message"></p>
+</section>
+<section id="examSection" class="panel glass hidden">
+ <div class="exam-top"><div><span class="eyebrow">তোমার পরীক্ষা চলছে</span><h2 id="examTitle">MCQ পরীক্ষা</h2></div><div class="timer-box"><small>অবশিষ্ট সময়</small><b id="timer">৩০:০০</b></div></div>
+ <div class="progress-track"><div id="progressBar"></div></div><div class="exam-meta"><span id="questionCounter">প্রশ্ন ১ / ২০</span><span id="answeredCounter">উত্তর দেওয়া: ০</span></div>
+ <article class="question-card"><div class="question-tags"><span id="qSubject"></span><span id="qChapter"></span><span id="qUniversity"></span></div><h3 id="questionText"></h3><div id="optionsList" class="options-list"></div></article>
+ <div class="exam-actions"><button id="prevBtn" class="secondary-btn">← আগের প্রশ্ন</button><button id="markBtn" class="secondary-btn">⚑ রিভিউ</button><button id="nextBtn" class="primary-btn">পরের প্রশ্ন →</button></div>
+ <div class="navigator-wrap"><div class="navigator-head"><b>প্রশ্ন তালিকা</b><small><i class="dot answered"></i> উত্তর দেওয়া <i class="dot marked"></i> রিভিউ</small></div><div id="questionNav" class="question-nav"></div></div>
+ <button id="submitBtn" class="submit-btn">পরীক্ষা শেষ করো</button>
+</section>
+<section id="resultSection" class="panel glass hidden">
+ <div class="result-head"><span class="eyebrow">EXAM COMPLETED</span><h2>তোমার পরীক্ষার ফলাফল</h2><p id="resultSubtitle"></p></div>
+ <div class="score-card"><small>প্রাপ্ত নম্বর</small><div><b id="scoreValue">০</b><span id="totalMarks">/ ২০</span></div><p id="accuracyText"></p></div>
+ <div class="result-stats"><div><b id="correctValue">০</b><small>সঠিক উত্তর</small></div><div><b id="wrongValue">০</b><small>ভুল উত্তর</small></div><div><b id="skipValue">০</b><small>উত্তর দাওনি</small></div><div><b id="negativeValue">০</b><small>কাটা নম্বর</small></div></div>
+ <div class="result-breakdown"><h3>প্রশ্নভিত্তিক বিশ্লেষণ</h3><div id="reviewList"></div></div>
+ <div class="result-actions"><button id="retryBtn" class="primary-btn">আবার পরীক্ষা দাও ↻</button><button id="backBtn" class="secondary-btn">সেটআপে ফিরে যাও</button></div>
+</section>
+<section id="historySection" class="panel glass hidden"><div class="section-heading"><div><span class="eyebrow">YOUR RECORD</span><h2>পরীক্ষার ইতিহাস</h2><p>এই ব্রাউজারে সংরক্ষিত সর্বশেষ ফলাফল।</p></div><button id="closeHistory" class="secondary-btn">বন্ধ করো</button></div><div id="historyList"></div></section>
+<section id="how" class="how-section"><span class="eyebrow">HOW IT WORKS</span><h2>সহজ তিনটি ধাপ</h2><div class="how-grid"><div class="how-card glass"><b>০১</b><h3>নির্বাচন করো</h3><p>বিষয়, অধ্যায়, বিশ্ববিদ্যালয়, প্রশ্নসংখ্যা ও সময় ঠিক করো।</p></div><div class="how-card glass"><b>০২</b><h3>পরীক্ষা দাও</h3><p>এলোমেলো প্রশ্নের উত্তর দাও এবং প্রয়োজনে রিভিউতে রাখো।</p></div><div class="how-card glass"><b>০৩</b><h3>ফলাফল দেখো</h3><p>সঠিক, ভুল, বাদ পড়া প্রশ্ন ও নম্বরের বিস্তারিত বিশ্লেষণ দেখো।</p></div></div></section>
+<footer>© ২০২৬ অ্যাডমিশনটেস্ট · নিয়মিত অনুশীলনই প্রস্তুতির চাবিকাঠি।<small>ডেমো প্রশ্নব্যাংক দেওয়া আছে। নিজের যাচাইকৃত প্রশ্ন যুক্ত করে পূর্ণাঙ্গ প্রশ্নব্যাংক তৈরি করো।</small></footer>
+</main><div id="toast" class="toast"></div><script src="app.js"></script></body></html>
